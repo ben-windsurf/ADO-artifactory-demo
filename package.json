@@ -1,0 +1,16 @@
+{
+  "name": "ado-artifacts-consumer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "show:proof": "bash scripts/show-proof.sh",
+    "setup:registry": "bash scripts/setup-registry.sh",
+    "clean:npmrc": "bash scripts/clean-npmrc.sh"
+  },
+  "dependencies": {
+    "@ado-demo/greeter": "^1.0.0",
+    "express": "^4.19.2"
+  }
+}
