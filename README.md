@@ -2,7 +2,7 @@
 
 This repo demonstrates **consuming a private npm package hosted on Azure DevOps Artifacts** (ADO) from an app whose **code lives in GitHub**. It's designed for isolation tools like **Devin**: you pass registry credentials at machine setup, and the VM can only pull from **your** ADO registry.
 
-> **Demo Note**: This is a test change to verify repository access and PR creation workflow.y.
+> **Demo Note**: This is a test change to verify repository access and PR creation workflow.
 
 The demo is intentionally **visual**: the app page shows
 - the **scoped registry URL** npm is using, and
